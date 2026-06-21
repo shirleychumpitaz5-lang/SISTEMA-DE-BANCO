@@ -1,0 +1,648 @@
+/* CONFIGURACIÓN GENERAL / RESETS */
+/* CONFIGURACIÓN GENERAL / RESETS */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+    background-color: #f4f6f9; /* Gris claro de fondo BCP */
+    color: #2c3e50;
+}
+
+/* ENCABEZADO PRINCIPAL */
+.main-header {
+    background-color: #ffffff;
+    padding: 12px 40px;
+    border-bottom: 2px solid #e2e8f0;
+}
+
+.header-container {
+    max-width: 1200px;
+    margin: 0 auto;
+    display: flex;
+    justify-content: flex-start;
+    align-items: center;
+}
+
+.logo-container a {
+    display: flex;
+    align-items: center;
+    text-decoration: none;
+}
+
+.logo-img {
+    height: 55px;
+    width: auto;
+    display: block;
+    transition: transform 0.2s ease;
+}
+
+.logo-img:hover {
+    transform: scale(1.02);
+}
+
+/* BARRA DE NAVEGACIÓN ESTILO BCP (AZUL ELÉCTRICO) */
+.navbar {
+    background-color: #002A64; /* Azul BCP Principal */
+    box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1);
+    position: relative;
+    z-index: 100;
+}
+
+.nav-container {
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.nav-links {
+    list-style: none;
+    display: flex;
+    justify-content: flex-start;
+}
+
+.nav-links > li {
+    position: relative;
+}
+
+.nav-links a {
+    display: block;
+    color: white;
+    text-decoration: none;
+    padding: 16px 22px;
+    font-weight: 600;
+    font-size: 0.95rem;
+    transition: background 0.3s ease;
+}
+
+/* Hover en azul más claro e institucional */
+.nav-links > li > a:hover {
+    background-color: #003985; 
+}
+
+/* MENÚS DESPLEGABLES (DROPDOWNS) */
+.dropdown-menu {
+    position: absolute;
+    top: 100%;
+    left: 0;
+    background-color: #ffffff;
+    list-style: none;
+    min-width: 220px;
+    box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.15);
+    border-radius: 0 0 8px 8px;
+    overflow: hidden;
+    display: none;
+    border-top: 3px solid #FF6200; /* Detalle Naranja característico del BCP */
+}
+
+.dropdown-menu li a {
+    color: #1c2430;
+    padding: 12px 20px;
+    font-size: 0.9rem;
+    border-bottom: 1px solid #f3f4f6;
+    font-weight: 500;
+}
+
+.dropdown-menu li a:hover {
+    background-color: #f0f4f9;
+    color: #002A64;
+    padding-left: 25px;
+}
+
+.dropdown:hover .dropdown-menu {
+    display: block;
+}
+
+/* ESTRUCTURA DEL CONTENIDO PRINCIPAL */
+.dashboard-container {
+    max-width: 1200px;
+    margin: 40px auto;
+    padding: 0 20px;
+}
+
+/* Sección de Bienvenida con degradado Azul BCP */
+.welcome-section {
+    text-align: left;
+    margin-bottom: 35px;
+    background: linear-gradient(135deg, #002A64, #0047ab);
+    color: white;
+    padding: 30px;
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(0, 42, 100, 0.15);
+}
+
+.welcome-section h2 {
+    font-size: 1.8rem;
+    margin-bottom: 8px;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.welcome-section p {
+    font-size: 1rem;
+    opacity: 0.95;
+}
+
+/* Layout */
+.main-layout {
+    display: grid;
+    grid-template-columns: 3fr 1fr;
+    gap: 30px;
+    align-items: start;
+}
+
+/* GRILLA DE SERVICIOS (TARJETAS) */
+.services-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 20px;
+}
+
+.card {
+    background: white;
+    padding: 25px 20px;
+    border-radius: 12px;
+    text-align: center;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.02);
+    border: 1px solid #e2e8f0;
+    transition: transform 0.2s ease, box-shadow 0.2s ease, border-color 0.2s;
+    cursor: pointer;
+}
+
+/* Al pasar el mouse cambia al color de acento Naranja BCP */
+.card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 12px 24px rgba(0, 0, 0, 0.08);
+    border-color: #FF6200; 
+}
+
+.card-icon {
+    font-size: 2.3rem;
+    display: block;
+    margin-bottom: 12px;
+}
+
+.card h3 {
+    font-size: 1.15rem;
+    color: #002A64;
+    margin-bottom: 6px;
+}
+
+.card p {
+    font-size: 0.88rem;
+    color: #64748b;
+}
+
+/* CAJA DE INGRESO (LOGIN) LATERAL */
+.login-sidebar {
+    position: sticky;
+    top: 20px;
+}
+
+.login-box {
+    background: white;
+    padding: 30px 24px;
+    border-radius: 14px;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.05);
+    border: 1px solid #e2e8f0;
+    border-top: 5px solid #002A64; /* Borde superior azul */
+}
+
+.login-box h3 {
+    color: #002A64;
+    margin-bottom: 20px;
+    font-size: 1.25rem;
+    text-align: center;
+}
+
+.input-group {
+    margin-bottom: 16px;
+}
+
+.input-group label {
+    display: block;
+    margin-bottom: 6px;
+    font-size: 0.85rem;
+    font-weight: 600;
+    color: #475569;
+}
+
+.input-group input {
+    width: 100%;
+    padding: 11px 14px;
+    border: 1px solid #cbd5e1;
+    border-radius: 8px;
+    font-size: 0.95rem;
+    background-color: #f8fafc;
+    transition: border-color 0.2s, background-color 0.2s;
+}
+
+.input-group input:focus {
+    outline: none;
+    border-color: #002A64;
+    background-color: white;
+}
+
+/* BOTÓN ANARANJADO TIPICO DEL BCP */
+.btn-submit {
+    width: 100%;
+    padding: 12px;
+    background-color: #ff6a0e; /* Naranja BCP */
+    color: white;
+    border: none;
+    border-radius: 8px;
+    font-size: 0.95rem;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background 0.2s;
+    margin-top: 10px;
+    box-shadow: 0 4px 6px rgba(255, 98, 0, 0.2);
+}
+
+.btn-submit:hover {
+    background-color: #e05600; /* Naranja más oscuro al presionar */
+}
+
+/* DISEÑO RESPONSIVO */
+@media (max-width: 950px) {
+    .main-layout {
+        grid-template-columns: 1fr;
+    }
+
+    .login-sidebar {
+        position: static;
+        margin-bottom: 30px;
+    }
+
+    .nav-links {
+        flex-wrap: wrap;
+    }
+
+    .nav-links a {
+        padding: 12px 16px;
+    }
+}
+/* ==========================================================================
+   1. VARIABLES DE COLOR EXACTAS DE LA IMAGEN Y CONFIGURACIÓN BASE
+   ========================================================================== */
+:root {
+    --azul-bcp-oscuro: #001A4E;  /* El azul profundo del fondo izquierdo */
+    --azul-bcp-brillante: #0044C1; /* El azul del encabezado de la app */
+    --naranja-bcp: #FF5F00;      /* El naranja vibrante de los iconos circulares */
+    --naranja-gradiente: #FD4F00; /* Naranja superior del fondo diagonal */
+    --gris-fondo: #f1f5f9;
+    --gris-texto: #1E293B;       /* Texto oscuro nítido */
+    --gris-suave: #64748b;
+    --blanco: #ffffff;
+    --borde: #e2e8f0;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Helvetica Neue', Arial, sans-serif;
+}
+
+body {
+    /* Fondo con el degradado diagonal idéntico a la imagen image_0b0fdc.png */
+    background: linear-gradient(135deg, var(--azul-bcp-oscuro) 0%, var(--azul-bcp-oscuro) 45%, var(--naranja-gradiente) 100%);
+    background-attachment: fixed;
+    color: var(--gris-texto);
+    line-height: 1.5;
+    min-height: 100vh;
+}
+
+/* ==========================================================================
+   2. ENCABEZADO PRINCIPAL (Estilo App Móvil de la imagen)
+   ========================================================================== */
+.main-header {
+    background-color: var(--azul-bcp-brillante); /* Azul brillante igual a la parte superior del celular */
+    padding: 15px 0;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.15);
+}
+
+.header-container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 20px;
+    display: flex;
+    align-items: center;
+}
+
+/* Forzar que el logo cambie de color para que sea blanco con naranja en fondo azul */
+.logo-container svg g[fill="#002A64"] {
+    fill: var(--blanco) !important;
+}
+.logo-container svg path[fill="#FF6200"] {
+    fill: var(--naranja-bcp) !important;
+}
+
+.header-tagline {
+    margin-left: 15px; 
+    border-left: 1px solid rgba(255,255,255,0.3) !important; 
+    padding-left: 15px; 
+    color: var(--blanco) !important; 
+    font-weight: 600; 
+    font-size: 0.9rem;
+}
+
+/* ==========================================================================
+   3. BARRA DE NAVEGACIÓN (Navbar integrado al fondo oscuro)
+   ========================================================================== */
+.navbar {
+    background-color: rgba(0, 26, 78, 0.8); /* Azul transparente para no tapar el degradado */
+    backdrop-filter: blur(5px);
+    border-bottom: 1px solid rgba(255,255,255,0.1);
+}
+
+.nav-container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+.nav-links {
+    list-style: none;
+    display: flex;
+}
+
+.nav-links > li {
+    position: relative;
+}
+
+.nav-links a {
+    display: block;
+    padding: 15px 20px;
+    color: var(--blanco);
+    text-decoration: none;
+    font-size: 0.95rem;
+    font-weight: 500;
+}
+
+.nav-links > li > a:hover {
+    background-color: rgba(255, 255, 255, 0.1);
+}
+
+/* Dropdowns */
+.dropdown-menu {
+    position: absolute;
+    top: 100%;
+    left: 0;
+    background-color: var(--blanco);
+    list-style: none;
+    min-width: 220px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.3);
+    display: none;
+    border-radius: 0 0 8px 8px;
+}
+
+.dropdown-menu a {
+    color: var(--azul-bcp-oscuro);
+    padding: 12px 20px;
+}
+
+.dropdown-menu a:hover {
+    background-color: #f1f5f9;
+    font-weight: 600;
+}
+
+.dropdown:hover .dropdown-menu {
+    display: block;
+}
+
+/* ==========================================================================
+   4. ESTRUCTURA Y CONTENEDOR FLOTANTE BLANCO (Como el contenedor de la App)
+   ========================================================================== */
+.dashboard-container {
+    max-width: 1200px;
+    margin: 40px auto;
+    padding: 0 20px;
+}
+
+/* Mensaje de Bienvenida sobre el degradado */
+.welcome-section {
+    padding: 10px 0 25px 0;
+    margin-bottom: 10px;
+}
+
+.welcome-section h2 {
+    color: var(--blanco);
+    font-size: 1.8rem;
+    font-weight: 700;
+    margin-bottom: 5px;
+    text-shadow: 0 2px 4px rgba(0,0,0,0.2);
+}
+
+.welcome-section p {
+    color: rgba(255, 255, 255, 0.8);
+    font-size: 1rem;
+}
+
+/* Caja de distribución principal */
+.main-layout {
+    display: table;
+    width: 100%;
+    table-layout: fixed;
+}
+
+/* Columna de Tarjetas e Iconos */
+.services-grid {
+    display: table-cell;
+    width: 68%;
+    padding-right: 30px;
+    vertical-align: top;
+}
+
+/* ==========================================================================
+   5. TARJETAS MODERNAS CON ICONOS CIRCULARES NARANJAS (Estilo App)
+   ========================================================================== */
+.card {
+    display: inline-block;
+    width: 48%;
+    background-color: var(--blanco);
+    margin: 0 2% 20px 0;
+    padding: 25px 20px;
+    /* Bordes muy redondeados idénticos a la interfaz de la imagen */
+    border-radius: 20px; 
+    border: none;
+    cursor: pointer;
+    vertical-align: top;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.15);
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+    text-align: center; /* Centrado como en la app */
+}
+
+.card:hover {
+    transform: scale(1.02);
+    box-shadow: 0 12px 25px rgba(0, 0, 0, 0.25);
+}
+
+/* Iconos circulares de color naranja vivo de image_0b0fdc.png */
+.card-icon {
+    font-size: 1.5rem;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 55px;
+    height: 55px;
+    background-color: var(--naranja-bcp);
+    color: var(--blanco);
+    border-radius: 50%; /* Círculo perfecto */
+    margin-bottom: 15px;
+    box-shadow: 0 4px 10px rgba(255, 95, 0, 0.3);
+}
+
+.card h3 {
+    color: var(--azul-bcp-oscuro);
+    font-size: 1.1rem;
+    font-weight: 700;
+    margin-bottom: 6px;
+}
+
+.card p {
+    color: var(--gris-suave);
+    font-size: 0.85rem;
+}
+
+/* ==========================================================================
+   6. BARRA LATERAL (Caja de inicio de sesión de la App)
+   ========================================================================== */
+.login-sidebar {
+    display: table-cell;
+    width: 32%;
+    vertical-align: top;
+}
+
+.login-box {
+    background-color: var(--blanco);
+    padding: 30px 25px;
+    border-radius: 24px; /* Súper redondeado estilo tarjeta de app */
+    border: none;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2);
+}
+
+.login-box h3 {
+    color: var(--azul-bcp-oscuro);
+    font-size: 1.3rem;
+    font-weight: 700;
+    margin-bottom: 25px;
+    text-align: center;
+}
+
+.input-group {
+    margin-bottom: 20px;
+}
+
+.input-group label {
+    display: block;
+    font-size: 0.85rem;
+    font-weight: 600;
+    margin-bottom: 8px;
+    color: var(--azul-bcp-oscuro);
+}
+
+.input-group input {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid var(--borde);
+    border-radius: 10px;
+    font-size: 0.95rem;
+    background-color: #f8fafc;
+}
+
+/* ==========================================================================
+   7. BOTÓN INGRESA NARANJA LLAMATIVO
+   ========================================================================== */
+.btn-submit {
+    width: 100%;
+    background: linear-gradient(135deg, var(--naranja-bcp) 0%, #ff4500 100%);
+    color: var(--blanco);
+    border: none;
+    padding: 14px;
+    font-size: 1rem;
+    font-weight: bold;
+    border-radius: 50px; /* Completamente ovalado como los botones modernos */
+    cursor: pointer;
+    box-shadow: 0 4px 15px rgba(255, 95, 0, 0.4);
+    transition: transform 0.2s ease, opacity 0.2s;
+}
+
+.btn-submit:hover {
+    transform: translateY(-2px);
+    opacity: 0.95;
+}
+/* ==========================================================================
+   CÓDIGO DE ADAPTACIÓN PARA CELULARES (MEDIA QUERIES)
+   ========================================================================== */
+
+@media (max-width: 768px) {
+    /* 1. Fuerza a que la estructura pase de horizontal a una sola columna vertical */
+    .main-layout {
+        display: flex !important;
+        flex-direction: column !important;
+        gap: 20px !important;
+    }
+
+    /* 2. La sección de servicios y la barra lateral toman todo el ancho del celular */
+    .services-grid, 
+    .login-sidebar {
+        width: 100% !important;
+        display: flex !important;
+        flex-direction: column !important;
+        padding-right: 0 !important; 
+    }
+
+    /* 3. Reordenamiento: Coloca la caja de sesión arriba y las tarjetas abajo */
+    .login-sidebar {
+        order: 1 !important; 
+    }
+    .services-grid {
+        order: 2 !important;
+        flex-wrap: wrap !important;
+        flex-direction: row !important; /* Mantiene las tarjetas en cuadrícula */
+        gap: 12px !important;
+    }
+
+    /* 4. Hace que las tarjetas ocupen exactamente la mitad de la pantalla (2 por fila) */
+    .card {
+        display: block !important;
+        float: none !important;
+        width: calc(50% - 6px) !important; 
+        margin: 0 !important;
+        padding: 15px 10px !important;
+    }
+
+    /* 5. Oculta el texto secundario del encabezado si la pantalla es muy estrecha */
+    .header-tagline {
+        display: none !important;
+    }
+
+    /* 6. Permite que el menú de navegación se pueda deslizar con el dedo hacia los lados */
+    .navbar {
+        overflow-x: auto !important;
+    }
+    .nav-links {
+        display: flex !important;
+    }
+    .nav-links > li {
+        white-space: nowrap !important; /* Evita que las letras se amontonen */
+    }
+}
+
+@media (max-width: 480px) {
+    /* 7. Para pantallas de celulares muy pequeños, las tarjetas pasan a 1 por fila */
+    .card {
+        width: 100% !important;
+    }
+
+    .welcome-section h2 {
+        font-size: 1.3rem !important;
+    }
+}

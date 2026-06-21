@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mis Tarjetas | BCP</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header class="main-header">
+        <div class="header-container">
+            <div class="logo-container">
+                <a href="index.html">
+                    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 450 120" style="height: 46px; width: auto; display: block;">
+                        <rect width="100%" height="100%" fill="none"/>
+                        <g fill="#002A64">
+                            <path d="M20 20 L45 20 L25 100 L0 100 Z" />
+                            <path d="M55 20 L80 20 L60 100 L35 100 Z" />
+                            <path d="M90 20 L115 20 L95 100 L70 100 Z" fill="#FF6200" />
+                        </g>
+                        <g fill="#002A64" font-family="'Helvetica Neue', Arial, sans-serif" font-weight="900" font-size="85">
+                            <text x="140" y="92" letter-spacing="-3">BCP</text>
+                        </g>
+                    </svg>
+                </a>
+            </div>
+            <div class="header-tagline" style="margin-left: 15px; border-left: 1px solid #cbd5e1; padding-left: 15px; color: #002A64; font-weight: 600; font-size: 0.9rem;">
+                Banca por Internet
+            </div>
+        </div>
+    </header>
+
+    <nav class="navbar">
+        <div class="nav-container">
+            <ul class="nav-links">
+                <li><a href="index.html">Inicio</a></li>
+                <li class="dropdown">
+                    <a href="consultas.html">Mis Cuentas ▾</a>
+                    <ul class="dropdown-menu">
+                        <li><a href="consultas.html">Saldos y Movimientos</a></li>
+                        <li><a href="consultas.html">Cuentas de Ahorros</a></li>
+                    </ul>
+                </li>
+                <li class="dropdown">
+                    <a href="transferencias.html">Transferir ▾</a>
+                    <ul class="dropdown-menu">
+                        <li><a href="transferencias.html">A Cuentas Mismas del BCP</a></li>
+                        <li><a href="transferencias.html">A Otros Bancos</a></li>
+                    </ul>
+                </li>
+                <li class="dropdown">
+                    <a href="pagos.html">Pagar Servicios ▾</a>
+                    <ul class="dropdown-menu">
+                        <li><a href="pagos.html">Luz, Agua y Teléfono</a></li>
+                        <li><a href="pagos.html">Pensiones y Universidades</a></li>
+                    </ul>
+                </li>
+                <li class="dropdown">
+                    <a href="prestamos.html">Créditos ▾</a>
+                    <ul class="dropdown-menu">
+                        <li><a href="prestamos.html">Efectivo Al Instante</a></li>
+                        <li><a href="prestamos.html">Simulador de Préstamos</a></li>
+                    </ul>
+                </li>
+                <li class="dropdown">
+                    <a href="tarjetas.html">Tarjetas ▾</a>
+                    <ul class="dropdown-menu">
+                        <li><a href="tarjetas.html">Configuración de Plásticos</a></li>
+                    </ul>
+                </li>
+                <li><a href="perfil.html">Configuración</a></li>
+                <li><a href="ayuda.html">Centro de Ayuda</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <main class="dashboard-container">
+        <section class="welcome-section">
+            <h2>Gestión de Tarjetas</h2>
+            <p>Configura límites de compras por internet y disposición de efectivo.</p>
+        </section>
+
+        <div style="background: white; padding: 25px; border-radius: 12px; box-shadow: 0 4px 6px -1px rgba(0,0,0,0.1); margin-top: 20px; max-width: 450px;">
+            <div style="background: linear-gradient(135deg, #002A64 0%, #1e40af 100%); color:white; padding: 20px; border-radius: 10px; margin-bottom: 20px;">
+                <p style="margin: 0; font-size: 0.8rem; letter-spacing: 1px;">DEBITO VISA BCP</p>
+                <p style="font-size: 1.3rem; font-weight: bold; margin: 25px 0 10px 0;">**** **** **** 5412</p>
+                <p style="margin: 0; font-size: 0.9rem;">SHIRLEY NICCOL CHUMPITAZ</p>
+            </div>
+            <button onclick="alert('Tarjeta apagada temporalmente.')" style="width: 100%; padding: 10px; background: #ef4444; color: white; border: none; border-radius: 6px; font-weight: bold; cursor: pointer;">Bloquear Tarjeta Temporalmente</button>
+        </div>
+    </main>
+</body>
+</html>

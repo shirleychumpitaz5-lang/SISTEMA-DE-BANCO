@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Banca por Internet | BCP</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- ENCABEZADO VÍABCP -->
+    <header class="main-header">
+        <div class="header-container">
+            <div class="logo-container">
+                <a href="index.html">
+                    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 450 120" style="height: 46px; width: auto; display: block;">
+                        <rect width="100%" height="100%" fill="none"/>
+                        <g fill="#002A64">
+                            <path d="M20 20 L45 20 L25 100 L0 100 Z" />
+                            <path d="M55 20 L80 20 L60 100 L35 100 Z" />
+                            <path d="M90 20 L115 20 L95 100 L70 100 Z" fill="#FF6200" />
+                        </g>
+                        <g fill="#002A64" font-family="'Helvetica Neue', Arial, sans-serif" font-weight="900" font-size="85">
+                            <text x="140" y="92" letter-spacing="-3">BCP</text>
+                        </g>
+                    </svg>
+                </a>
+            </div>
+            <div class="header-tagline" style="margin-left: 15px; border-left: 1px solid #cbd5e1; padding-left: 15px; color: #002A64; font-weight: 600; font-size: 0.9rem;">
+                Banca por Internet
+            </div>
+        </div>
+    </header>
+
+    <!-- BARRA DE NAVEGACIÓN -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <ul class="nav-links">
+                <li><a href="index.html">Inicio</a></li>
+                <li class="dropdown">
+                    <a href="consultas.html">Mis Cuentas ▾</a>
+                    <ul class="dropdown-menu">
+                        <li><a href="consultas.html">Saldos y Movimientos</a></li>
+                        <li><a href="consultas.html">Cuentas de Ahorros</a></li>
+                    </ul>
+                </li>
+                <li class="dropdown">
+                    <a href="transferencias.html">Transferir ▾</a>
+                    <ul class="dropdown-menu">
+                        <li><a href="transferencias.html">A Cuentas Mismas del BCP</a></li>
+                        <li><a href="transferencias.html">A Otros Bancos</a></li>
+                    </ul>
+                </li>
+                <li class="dropdown">
+                    <a href="pagos.html">Pagar Servicios ▾</a>
+                    <ul class="dropdown-menu">
+                        <li><a href="pagos.html">Luz, Agua y Teléfono</a></li>
+                        <li><a href="pagos.html">Pensiones y Universidades</a></li>
+                    </ul>
+                </li>
+                <li class="dropdown">
+                    <a href="prestamos.html">Créditos ▾</a>
+                    <ul class="dropdown-menu">
+                        <li><a href="prestamos.html">Efectivo Al Instante</a></li>
+                        <li><a href="prestamos.html">Simulador de Préstamos</a></li>
+                    </ul>
+                </li>
+                <li class="dropdown">
+                    <a href="tarjetas.html">Tarjetas ▾</a>
+                    <ul class="dropdown-menu">
+                        <li><a href="tarjetas.html">Configuración de Plásticos</a></li>
+                    </ul>
+                </li>
+                <li><a href="perfil.html">Configuración</a></li>
+                <li><a href="ayuda.html">Centro de Ayuda</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- CONTENIDO PRINCIPAL -->
+    <main class="dashboard-container">
+        <section class="welcome-section">
+            <h2>¡Hola, Shirley! Te damos la bienvenida a VíaBCP</h2>
+            <p>Realiza tus operaciones de forma 100% segura con tu Token Digital.</p>
+        </section>
+
+        <div class="main-layout">
+            <section class="services-grid">
+                <div class="card" onclick="window.location.href='consultas.html'">
+                    <span class="card-icon">💰</span>
+                    <h3>Saldos y Cuentas</h3>
+                    <p>Consulta tus fondos disponibles</p>
+                </div>
+                <div class="card" onclick="window.location.href='transferencias.html'">
+                    <span class="card-icon">🔄</span>
+                    <h3>Transferencias</h3>
+                    <p>Envía dinero a cuentas BCP y otros</p>
+                </div>
+                <div class="card" onclick="window.location.href='pagos.html'">
+                    <span class="card-icon">💳</span>
+                    <h3>Pago de Servicios</h3>
+                    <p>Luz, agua, internet y colegios</p>
+                </div>
+                <div class="card" onclick="window.location.href='prestamos.html'">
+                    <span class="card-icon">🏦</span>
+                    <h3>Préstamos Ofertados</h3>
+                    <p>Solicita financiamiento inmediato</p>
+                </div>
+                <div class="card" onclick="window.location.href='tarjetas.html'">
+                    <span class="card-icon">🪪</span>
+                    <h3>Mis Tarjetas</h3>
+                    <p>Límites, consumos y bloqueos</p>
+                </div>
+                <div class="card" onclick="window.location.href='consultas.html'">
+                    <span class="card-icon">📊</span>
+                    <h3>Movimientos</h3>
+                    <p>Historial y estados de cuenta</p>
+                </div>
+                <div class="card" onclick="window.location.href='perfil.html'">
+                    <span class="card-icon">👤</span>
+                    <h3>Mi Perfil BCP</h3>
+                    <p>Actualizar datos y Token</p>
+                </div>
+                <div class="card" onclick="window.location.href='ayuda.html'">
+                    <span class="card-icon">❓</span>
+                    <h3>Soporte y Ayuda</h3>
+                    <p>Contacto con tu asesor 24/7</p>
+                </div>
+            </section>
+
+            <aside class="login-sidebar">
+                <div class="login-box">
+                    <h3>Sesión Activa</h3>
+                    <form>
+                        <div class="input-group">
+                            <label for="username">Usuario Titular</label>
+                            <input type="text" id="username" value="Shirley1212" readonly style="background-color: #f8fafc; cursor: not-allowed; font-weight: 600; color: #334155;">
+                        </div>
+                        <div class="input-group">
+                            <label for="password">Clave de Internet</label>
+                            <input type="password" id="password" value="••••••••" readonly style="background-color: #f8fafc; cursor: not-allowed; color: #cbd5e1;">
+                        </div>
+                        <button type="button" class="btn-submit" onclick="alert('Has cerrado tu sesión en VíaBCP de forma segura.')">Cerrar Sesión Seguro</button>
+                    </form>
+                </div>
+            </aside>
+        </div>
+    </main>
+</body>
+</html>
